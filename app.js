@@ -248,7 +248,7 @@ document.addEventListener('DOMContentLoaded', () => {
         fd.append('_template', 'table');
         fd.append('_captcha', 'false');
         fd.append('_source_url', window.location.href);
-        const res = await fetch('https://formsubmit.co/ajax/certifiedautoappraisers@gmail.com', {
+        const res = await fetch('https://formsubmit.co/ajax/3fb6344bbc7593d2d04c88cda359e0b3', {
           method: 'POST',
           body: fd,
           headers: { 'Accept': 'application/json' }
@@ -277,7 +277,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const orderForm = document.getElementById('orderForm');
   if (orderForm) {
     // Reconfigure the form for real multipart submission with attachments
-    orderForm.setAttribute('action', 'https://formsubmit.co/certifiedautoappraisers@gmail.com');
+    orderForm.setAttribute('action', 'https://formsubmit.co/3fb6344bbc7593d2d04c88cda359e0b3');
     orderForm.setAttribute('method', 'POST');
     orderForm.setAttribute('enctype', 'multipart/form-data');
 
