@@ -203,6 +203,9 @@ ul{padding-left:24px}li{margin-bottom:8px;font-size:15px}
 </html>`);
 });
 
+// Block the stale duplicate build copy so it is not indexed
+app.use('/dist', (req, res) => res.status(404).send('Not found'));
+
 // Serve static files from current directory
 app.use(express.static(path.join(__dirname), {
   extensions: ['html'],
