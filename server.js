@@ -151,7 +151,7 @@ ul{padding-left:24px}li{margin-bottom:8px;font-size:15px}
   <p>ASCAA Certified &bull; USPAP Compliant &bull; 26+ Years Experience &bull; <a href="/">Back to Home</a></p>
 </div>
 <div class="wrap">
-  <p>Salt Lake City Auto Appraisers provides <strong>ASCAA Certified Auto Appraiser</strong> services throughout the state of Georgia, including Salt Lake City, Draper, West Jordan, South Jordan, Sandy, Murray, Sugar House, Johns Creek, Duluth, Gwinnett, Cobb, DeKalb, Fulton, and every other Utah county. Founded by <strong>Danny Hudson</strong>, ASCAA Certification #1095363 and Licensed Adjuster. All appraisals follow USPAP (Uniform Standards of Professional Appraisal Practice) guidelines and are accepted by Utah courts, insurance companies, banks, and attorneys.</p>
+  <p>Salt Lake City Auto Appraisers provides <strong>ASCAA Certified Auto Appraiser</strong> services throughout the state of Georgia, including Salt Lake City, Draper, West Jordan, South Jordan, Sandy, Murray, Sugar House, Johns Creek, Duluth, Gwinnett, Cobb, DeKalb, Fulton, and every other Utah county. Founded by <strong>Danny Hudson</strong>, ASCAA Certification #1095363. All appraisals follow USPAP (Uniform Standards of Professional Appraisal Practice) guidelines and are accepted by Utah courts, insurance companies, banks, and attorneys.</p>
 
   <h2>Appraisal Services Available Throughout Georgia</h2>
   <ul>
